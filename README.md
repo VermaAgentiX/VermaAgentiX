@@ -2,7 +2,7 @@
 
 <!-- ═══════════════ HEADER BANNER ═══════════════ -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:00f58a&height=220&section=header&text=Abhishek%20Verma&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Full%20Stack%20Developer%20%E2%80%A2%20Idea%20Design%20Build&descSize=18&descAlignY=58" alt="header" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:00f58a&height=220&section=header&text=Abhishek%20Verma&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Full%20Stack%20Developer%20%E2%80%A2%20aka.%20Archon%20Vertex&descSize=18&descAlignY=58" alt="header" />
 </p>
 
 <p align="center">
