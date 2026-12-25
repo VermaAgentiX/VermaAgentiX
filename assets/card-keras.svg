@@ -1,76 +1,96 @@
-<svg width="460" height="192" viewBox="0 0 460 192" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Keras Designer">
+<svg width="480" height="206" viewBox="0 0 480 206" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Keras Designer">
   <defs>
-    <linearGradient id="cb" x1="0" y1="0" x2="460" y2="192" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B111E"/>
-      <stop offset="100%" stop-color="#0D1726"/>
+    <linearGradient id="cbg" x1="0" y1="0" x2="480" y2="206" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07090D"/>
+      <stop offset="100%" stop-color="#0C1018"/>
     </linearGradient>
-    <radialGradient id="cg" cx="0.92" cy="0.12" r="0.55">
-      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.20"/>
-      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    <radialGradient id="catm" cx="0.86" cy="0.28" r="0.48">
+      <stop offset="0%" stop-color="#8B7CFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#07090D" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="topBar" x1="0" y1="0" x2="460" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#A78BFA"/>
-      <stop offset="60%" stop-color="#00D4FF"/>
-      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.1"/>
+    <linearGradient id="crim" x1="0" y1="0" x2="480" y2="206" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#1E2634" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#8B7CFF" stop-opacity="0.42"/>
     </linearGradient>
-    <linearGradient id="rim" x1="0" y1="0" x2="460" y2="192" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.55"/>
-      <stop offset="50%" stop-color="#1B2838" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0.45"/>
-    </linearGradient>
-    <filter id="pGlow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="2.5" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+    <pattern id="halftone" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.55" fill="#94A3B8" fill-opacity="0.11"/>
+    </pattern>
+    <filter id="cglow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
+    <clipPath id="cclip"><rect x="1" y="1" width="478" height="204" rx="14"/></clipPath>
     <style>
-      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
       .sans { font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif; }
-      @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
-      @keyframes shimmer { 0% { transform: translateX(-140px); } 100% { transform: translateX(520px); } }
-      .pdot { animation: pulseDot 2.1s ease-in-out infinite; }
-      .shim { animation: shimmer 4.6s linear infinite; }
+      @keyframes blinkC { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+      @keyframes scanY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(52px); } }
+      @keyframes scanX { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(74px); } }
+      @keyframes dashC { from { stroke-dashoffset: 48; } to { stroke-dashoffset: 0; } }
+      @keyframes shimC { 0% { transform: translateX(-120px); } 100% { transform: translateX(520px); } }
+      .blink-c { animation: blinkC 2s ease-in-out infinite; }
+      .scan-y { animation: scanY 3.2s ease-in-out infinite; }
+      .scan-x { animation: scanX 3.4s ease-in-out infinite; }
+      .dash-c { stroke-dasharray: 5 5; animation: dashC 1.8s linear infinite; }
+      .shim-c { animation: shimC 5s linear infinite; }
     </style>
-    <clipPath id="cc">
-      <rect x="1" y="1" width="458" height="190" rx="14"/>
-    </clipPath>
   </defs>
 
-  <g clip-path="url(#cc)">
-    <rect width="460" height="192" rx="14" fill="url(#cb)"/>
-    <rect width="460" height="192" rx="14" fill="url(#cg)"/>
-    <!-- Top animated laser strip -->
-    <rect x="0" y="0" width="460" height="3" fill="url(#topBar)"/>
-    <rect class="shim" x="0" y="0" width="110" height="3" fill="#FFFFFF" opacity="0.55"/>
+  <g clip-path="url(#cclip)">
+    <rect width="480" height="206" fill="url(#cbg)"/>
+    <rect width="480" height="206" fill="url(#halftone)"/>
+    <rect width="480" height="206" fill="url(#catm)"/>
+    <!-- Specular Top Hairline + Moving Light -->
+    <rect x="0" y="0" width="480" height="1.5" fill="#1E293B"/>
+    <rect class="shim-c" x="0" y="0" width="110" height="2" fill="#8B7CFF" opacity="0.85"/>
 
-    <!-- Index & Status -->
-    <text x="24" y="29" fill="#A78BFA" font-size="10" font-weight="700" letter-spacing="1.4" class="mono">03 // DEEP LEARNING</text>
-    <circle cx="378.7" cy="25" r="3" fill="#A78BFA" class="pdot" filter="url(#pGlow)"/>
-    <text x="436" y="29" text-anchor="end" fill="#8EA3B8" font-size="9.5" font-weight="600" letter-spacing="1" class="mono">2 STARS</text>
+    <!-- Top Console Meta Strip -->
+    <text x="24" y="27" fill="#8B7CFF" font-size="9" font-weight="700" letter-spacing="1.6" class="mono">NODE 03 // DEEP LEARNING</text>
+    <circle cx="402.2" cy="23.5" r="2.6" fill="#8B7CFF" class="blink-c" filter="url(#cglow)"/>
+    <text x="456" y="27" text-anchor="end" fill="#64748B" font-size="8.8" font-weight="600" letter-spacing="1.1" class="mono">2 STARS</text>
+    <line x1="24" y1="36" x2="456" y2="36" stroke="#18202D" stroke-width="0.9"/>
 
-    <!-- Icon Container -->
-    <g transform="translate(24, 44)">
-      <rect width="42" height="42" rx="10" fill="#07101B" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1.2"/>
-      <circle cx="11" cy="13" r="2.5" fill="#A78BFA"/><circle cx="11" cy="29" r="2.5" fill="#A78BFA"/><circle cx="21" cy="21" r="3" fill="#00D4FF"/><circle cx="31" cy="13" r="2.5" fill="#00F58A"/><circle cx="31" cy="29" r="2.5" fill="#00F58A"/><path d="M13.5 14.5 L18.5 19.5 M13.5 27.5 L18.5 22.5 M23.5 19.5 L28.5 14.5 M23.5 22.5 L28.5 27.5" stroke="#A78BFA" stroke-width="1.2"/>
+    <!-- Right-side Live Animated Micro-Visualization Box -->
+    <g transform="translate(336, 52)">
+      <rect width="120" height="86" rx="8" fill="#06080C" stroke="#1F2838" stroke-width="1"/>
+      
+  <g stroke="#2B3648" stroke-width="0.9">
+    <line x1="22" y1="22" x2="60" y2="18"/><line x1="22" y1="22" x2="60" y2="42"/><line x1="22" y1="22" x2="60" y2="62"/>
+    <line x1="22" y1="54" x2="60" y2="18"/><line x1="22" y1="54" x2="60" y2="42"/><line x1="22" y1="54" x2="60" y2="62"/>
+    <line x1="60" y1="18" x2="98" y2="38"/><line x1="60" y1="42" x2="98" y2="38"/><line x1="60" y1="62" x2="98" y2="38"/>
+  </g>
+  <circle cx="22" cy="22" r="4" fill="#8B7CFF"/>
+  <circle cx="22" cy="54" r="4" fill="#8B7CFF"/>
+  <circle cx="60" cy="18" r="4" fill="#58A6FF"/>
+  <circle cx="60" cy="42" r="4.5" fill="#67E8F9"/>
+  <circle cx="60" cy="62" r="4" fill="#58A6FF"/>
+  <circle cx="98" cy="38" r="5" fill="#10F5A0" filter="url(#cglow)"/>
+  <circle r="2.2" fill="#FFFFFF" filter="url(#cglow)">
+    <animateMotion dur="2s" repeatCount="indefinite" path="M 22 22 L 60 42 L 98 38"/>
+  </circle>
+  <circle r="2.2" fill="#FFFFFF" filter="url(#cglow)">
+    <animateMotion dur="2.2s" begin="0.8s" repeatCount="indefinite" path="M 22 54 L 60 18 L 98 38"/>
+  </circle>
+  <text x="60" y="80" text-anchor="middle" fill="#64748B" font-size="6.8" letter-spacing="0.8" class="mono">KERAS • LIVE SYNC</text>
+
     </g>
 
-    <!-- Title & Description -->
-    <text x="78" y="64" fill="#F0F6FC" font-size="18.5" font-weight="700" class="sans">Keras Designer</text>
-    <text x="78" y="81" fill="#00D4FF" font-size="10.5" font-weight="600" letter-spacing="0.4" class="mono">github.com/VermaAgentiX  ↗</text>
+    <!-- Main Content Left -->
+    <text x="24" y="72" fill="#F8FAFC" font-size="20" font-weight="700" class="sans">Keras Designer</text>
+    <text x="24" y="89" fill="#67E8F9" font-size="9.5" font-weight="600" letter-spacing="0.4" class="mono">github.com/VermaAgentiX  ↗</text>
 
-    <text x="24" y="109" fill="#B5C4D4" font-size="12.5" class="sans">Visual neural-network architecture editor with live</text>
-    <text x="24" y="127" fill="#8B9EB3" font-size="12.5" class="sans">layer validation &amp; Keras/TensorFlow code sync.</text>
+    <text x="24" y="116" fill="#B6C2D4" font-size="12" class="sans">Visual neural-network editor with real-time</text>
+    <text x="24" y="134" fill="#7D8BA1" font-size="12" class="sans">layer validation &amp; TF/Keras code export.</text>
 
-    <!-- Stack Pills -->
-    <rect x="24" y="142" width="61.2" height="24" rx="6" fill="#0A1320" stroke="#A78BFA" stroke-opacity="0.34" stroke-width="1"/><text x="54.6" y="158" text-anchor="middle" fill="#C9E7E0" font-size="10" font-weight="600" class="mono">Python</text>
-  <rect x="93.2" y="142" width="68.4" height="24" rx="6" fill="#0A1320" stroke="#A78BFA" stroke-opacity="0.34" stroke-width="1"/><text x="127.4" y="158" text-anchor="middle" fill="#C9E7E0" font-size="10" font-weight="600" class="mono">PySide6</text>
-  <rect x="169.60000000000002" y="142" width="56.0" height="24" rx="6" fill="#0A1320" stroke="#A78BFA" stroke-opacity="0.34" stroke-width="1"/><text x="197.6" y="158" text-anchor="middle" fill="#C9E7E0" font-size="10" font-weight="600" class="mono">Keras</text>
-  <rect x="233.60000000000002" y="142" width="90.0" height="24" rx="6" fill="#0A1320" stroke="#A78BFA" stroke-opacity="0.34" stroke-width="1"/><text x="278.6" y="158" text-anchor="middle" fill="#C9E7E0" font-size="10" font-weight="600" class="mono">TensorFlow</text>
+    <!-- Stack Tags -->
+    <rect x="24" y="158" width="56.8" height="22" rx="4" fill="#0D1119" stroke="#263042" stroke-width="1"/><text x="52.4" y="172.5" text-anchor="middle" fill="#CBD5E1" font-size="9.2" font-weight="600" class="mono">Python</text>
+    <rect x="87.8" y="158" width="63.6" height="22" rx="4" fill="#0D1119" stroke="#263042" stroke-width="1"/><text x="119.6" y="172.5" text-anchor="middle" fill="#CBD5E1" font-size="9.2" font-weight="600" class="mono">PySide6</text>
+    <rect x="158.39999999999998" y="158" width="54.0" height="22" rx="4" fill="#0D1119" stroke="#263042" stroke-width="1"/><text x="185.4" y="172.5" text-anchor="middle" fill="#CBD5E1" font-size="9.2" font-weight="600" class="mono">Keras</text>
+    <rect x="219.39999999999998" y="158" width="84.0" height="22" rx="4" fill="#0D1119" stroke="#263042" stroke-width="1"/><text x="261.4" y="172.5" text-anchor="middle" fill="#CBD5E1" font-size="9.2" font-weight="600" class="mono">TensorFlow</text>
 
-    <!-- Subtle Corner Accent -->
-    <path d="M 434 176 L 446 176 L 446 164" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1.6" fill="none"/>
+    <!-- Crisp bottom-right bracket -->
+    <path d="M 454 190 L 466 190 L 466 178" stroke="#475569" stroke-width="1.2" fill="none"/>
   </g>
-  <rect x="1" y="1" width="458" height="190" rx="14" fill="none" stroke="url(#rim)" stroke-width="1.3"/>
+  <rect x="1" y="1" width="478" height="204" rx="14" fill="none" stroke="url(#crim)" stroke-width="1.1"/>
 </svg>

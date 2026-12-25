@@ -1,0 +1,64 @@
+<svg width="1000" height="122" viewBox="0 0 1000 122" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="System Telemetry and Active Research">
+  <defs>
+    <linearGradient id="tBg" x1="0" y1="0" x2="1000" y2="122" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07090D"/>
+      <stop offset="100%" stop-color="#0B0F16"/>
+    </linearGradient>
+    <linearGradient id="arcG" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58A6FF"/>
+      <stop offset="50%" stop-color="#8B7CFF"/>
+      <stop offset="100%" stop-color="#10F5A0"/>
+    </linearGradient>
+    <filter id="tGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif; }
+      @keyframes eqA { 0%, 100% { transform: scaleY(0.45); } 50% { transform: scaleY(1); } }
+      @keyframes eqB { 0%, 100% { transform: scaleY(0.95); } 50% { transform: scaleY(0.35); } }
+      @keyframes blinkT { 0%, 100% { opacity: 1; } 50% { opacity: 0.2; } }
+      .eq1 { transform-box: fill-box; transform-origin: bottom; animation: eqA 1.6s ease-in-out infinite; }
+      .eq2 { transform-box: fill-box; transform-origin: bottom; animation: eqB 1.9s ease-in-out infinite; }
+      .eq3 { transform-box: fill-box; transform-origin: bottom; animation: eqA 1.3s ease-in-out infinite; }
+      .eq4 { transform-box: fill-box; transform-origin: bottom; animation: eqB 1.7s ease-in-out infinite; }
+      .bt { animation: blinkT 1.8s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect width="1000" height="122" rx="14" fill="url(#tBg)" stroke="#1E2634" stroke-width="1.2"/>
+  <line x1="250" y1="18" x2="250" y2="104" stroke="#18202D" stroke-width="1"/>
+  <line x1="500" y1="18" x2="500" y2="104" stroke="#18202D" stroke-width="1"/>
+  <line x1="750" y1="18" x2="750" y2="104" stroke="#18202D" stroke-width="1"/>
+
+  <!-- Panel 1: Runtime Core -->
+  <text x="26" y="34" fill="#64748B" font-size="9" font-weight="700" letter-spacing="1.5" class="mono">01 // CORE RUNTIME</text>
+  <text x="26" y="64" fill="#F8FAFC" font-size="16" font-weight="700" class="sans">Python • JS • SQL</text>
+  <text x="26" y="84" fill="#10F5A0" font-size="10" class="mono">FULL-STACK &amp; AI ENGINE</text>
+  <!-- Mini Equalizer -->
+  <g transform="translate(202, 46)" fill="#10F5A0">
+    <rect class="eq1" x="0" y="0" width="4" height="19" rx="1"/>
+    <rect class="eq2" x="8" y="0" width="4" height="19" rx="1" fill="#58A6FF"/>
+    <rect class="eq3" x="16" y="0" width="4" height="19" rx="1" fill="#8B7CFF"/>
+    <rect class="eq4" x="24" y="0" width="4" height="19" rx="1"/>
+  </g>
+
+  <!-- Panel 2: Semi-Circular Focus Gauge (ref image_6!) -->
+  <text x="276" y="34" fill="#64748B" font-size="9" font-weight="700" letter-spacing="1.5" class="mono">02 // MODE</text>
+  <path d="M 310 86 A 48 48 0 0 1 406 86" stroke="#1D2636" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M 310 86 A 48 48 0 0 1 398 58" stroke="url(#arcG)" stroke-width="7" stroke-linecap="round" fill="none" filter="url(#tGlow)"/>
+  <text x="358" y="79" text-anchor="middle" fill="#F8FAFC" font-size="15" font-weight="800" class="mono">AI-FIRST</text>
+  <text x="358" y="96" text-anchor="middle" fill="#67E8F9" font-size="8.2" letter-spacing="1" class="mono">LOCAL + CLOUD</text>
+
+  <!-- Panel 3: Active Research -->
+  <text x="526" y="34" fill="#64748B" font-size="9" font-weight="700" letter-spacing="1.5" class="mono">03 // RESEARCH LAB</text>
+  <text x="526" y="64" fill="#F8FAFC" font-size="17" font-weight="700" class="sans">LangGraph &amp; Agents</text>
+  <text x="526" y="84" fill="#A5B4FC" font-size="10" class="mono">MULTI-AGENT • DL<tspan class="bt"> _</tspan></text>
+
+  <!-- Panel 4: Education & Base -->
+  <text x="776" y="34" fill="#64748B" font-size="9" font-weight="700" letter-spacing="1.5" class="mono">04 // BASE STATION</text>
+  <text x="776" y="64" fill="#F8FAFC" font-size="17" font-weight="700" class="sans">OIST Bhopal • 2026</text>
+  <text x="776" y="84" fill="#FFB454" font-size="10" class="mono">B.TECH CSE (AI &amp; ML)</text>
+  <circle cx="964" cy="30.5" r="3" fill="#10F5A0" class="bt" filter="url(#tGlow)"/>
+</svg>

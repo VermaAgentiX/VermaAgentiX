@@ -1,0 +1,174 @@
+<svg width="1000" height="330" viewBox="0 0 1000 330" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Multi-Agent AI Workflow Orchestration">
+  <defs>
+    <linearGradient id="afBg" x1="0" y1="0" x2="1000" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050608"/>
+      <stop offset="50%" stop-color="#090C12"/>
+      <stop offset="100%" stop-color="#05070B"/>
+    </linearGradient>
+    <radialGradient id="hubHalo" cx="0.5" cy="0.34" r="0.32">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#10F5A0" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#050608" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sparkHalo" cx="0.72" cy="0.45" r="0.18">
+      <stop offset="0%" stop-color="#FFB454" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFB454" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="afDots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.7" fill="#475569" fill-opacity="0.32"/>
+    </pattern>
+    <filter id="afGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="amberGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif; }
+      @keyframes flowDash { from { stroke-dashoffset: 60; } to { stroke-dashoffset: 0; } }
+      @keyframes spinRingA { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes spinRingB { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes pulseHub { 0%, 100% { opacity: 0.65; } 50% { opacity: 1; } }
+      .dash-flow { stroke-dasharray: 6 6; animation: flowDash 1.6s linear infinite; }
+      .dash-fast { stroke-dasharray: 10 8; animation: flowDash 1.1s linear infinite; }
+      .spin-l { transform-origin: 205px 212px; animation: spinRingA 11s linear infinite; }
+      .spin-l2 { transform-origin: 205px 212px; animation: spinRingB 16s linear infinite; }
+      .spin-r { transform-origin: 795px 212px; animation: spinRingB 10s linear infinite; }
+      .spin-r2 { transform-origin: 795px 212px; animation: spinRingA 15s linear infinite; }
+      .ph { animation: pulseHub 2.2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1000" height="330" rx="16" fill="url(#afBg)" stroke="#1E2634" stroke-width="1.2"/>
+  <rect width="1000" height="330" rx="16" fill="url(#afDots)"/>
+  <rect width="1000" height="330" rx="16" fill="url(#hubHalo)"/>
+  <rect width="1000" height="330" rx="16" fill="url(#sparkHalo)"/>
+
+  <!-- Header Telemetry Bar -->
+  <text x="28" y="27" fill="#67E8F9" font-size="9.5" font-weight="700" letter-spacing="2" class="mono">// AGENT ORCHESTRATION TOPOLOGY</text>
+  <circle cx="750" cy="23.5" r="2.8" fill="#10F5A0" class="ph" filter="url(#afGlow)"/>
+  <text x="972" y="27" text-anchor="end" fill="#94A3B8" font-size="9" letter-spacing="1.4" class="mono">3 PIPELINES ACTIVE  •  LIVE FLOW</text>
+  <line x1="28" y1="38" x2="972" y2="38" stroke="#18202D" stroke-width="1"/>
+
+  <!-- Top Input Stream -> Hub -->
+  <rect x="424" y="49" width="152" height="22" rx="11" fill="#0B0F17" stroke="#2D3A4E" stroke-width="1"/>
+  <text x="500" y="63.5" text-anchor="middle" fill="#CBD5E1" font-size="9" font-weight="700" letter-spacing="1.5" class="mono">INPUT // TASKS &amp; DATA</text>
+  <line x1="500" y1="71" x2="500" y2="96" stroke="#58A6FF" stroke-opacity="0.55" stroke-width="1.4" class="dash-flow"/>
+  <circle r="2.6" fill="#FFFFFF" filter="url(#afGlow)">
+    <animateMotion dur="1.6s" repeatCount="indefinite" path="M 500 71 L 500 96"/>
+  </circle>
+
+  <!-- Connection Conduits (Hub -> 3 Subsystems) -->
+  <!-- Left: Hub -> Orbital Reasoning Ring (Ice Blue) -->
+  <path d="M 380 124 C 295 124, 240 124, 205 154" stroke="#58A6FF" stroke-opacity="0.35" stroke-width="1.4" fill="none"/>
+  <path d="M 380 124 C 295 124, 240 124, 205 154" stroke="#58A6FF" stroke-width="1.6" fill="none" class="dash-flow"/>
+  <!-- Center: Hub -> Memory & Tools (Emerald) -->
+  <path d="M 500 150 L 500 182" stroke="#10F5A0" stroke-opacity="0.35" stroke-width="1.4" fill="none"/>
+  <path d="M 500 150 L 500 182" stroke="#10F5A0" stroke-width="1.6" fill="none" class="dash-flow"/>
+  <!-- Right: Hub -> Execution Ring (Thermal Amber Spark - ref image_2!) -->
+  <path d="M 620 124 C 705 124, 760 124, 795 154" stroke="#FFB454" stroke-opacity="0.4" stroke-width="1.4" fill="none"/>
+  <path d="M 620 124 C 705 124, 760 124, 795 154" stroke="#FFB454" stroke-width="1.8" fill="none" class="dash-fast"/>
+
+  <!-- Bottom Collector Conduits (3 Subsystems -> Output Bus) -->
+  <path d="M 205 270 C 205 294, 340 296, 405 296" stroke="#58A6FF" stroke-opacity="0.38" stroke-width="1.2" fill="none" class="dash-flow"/>
+  <path d="M 500 246 L 500 284" stroke="#10F5A0" stroke-opacity="0.4" stroke-width="1.2" fill="none" class="dash-flow"/>
+  <path d="M 795 270 C 795 294, 660 296, 595 296" stroke="#FFB454" stroke-opacity="0.4" stroke-width="1.2" fill="none" class="dash-flow"/>
+
+  <!-- Animated Photon Packets along conduits -->
+  <circle r="2.8" fill="#67E8F9" filter="url(#afGlow)">
+    <animateMotion dur="2.1s" repeatCount="indefinite" path="M 380 124 C 295 124, 240 124, 205 154"/>
+  </circle>
+  <circle r="2.2" fill="#FFFFFF" filter="url(#afGlow)">
+    <animateMotion dur="2.1s" begin="1s" repeatCount="indefinite" path="M 380 124 C 295 124, 240 124, 205 154"/>
+  </circle>
+  <circle r="2.8" fill="#10F5A0" filter="url(#afGlow)">
+    <animateMotion dur="1.4s" repeatCount="indefinite" path="M 500 150 L 500 182"/>
+  </circle>
+  <!-- Blazing Amber Energy Spark (ref image_2!) -->
+  <circle r="3.4" fill="#FFF3D6" filter="url(#amberGlow)">
+    <animateMotion dur="1.7s" repeatCount="indefinite" path="M 620 124 C 705 124, 760 124, 795 154"/>
+  </circle>
+  <circle r="6" fill="#FFB454" fill-opacity="0.35">
+    <animateMotion dur="1.7s" repeatCount="indefinite" path="M 620 124 C 705 124, 760 124, 795 154"/>
+  </circle>
+
+  <!-- CENTER HUB NODE: ARCHON AI ORCHESTRATOR -->
+  <g transform="translate(380, 96)">
+    <rect width="240" height="54" rx="12" fill="#0E131D" stroke="#58A6FF" stroke-opacity="0.65" stroke-width="1.3"/>
+    <rect x="0" y="0" width="240" height="2.5" rx="1.2" fill="#58A6FF"/>
+    <rect x="14" y="14" width="26" height="26" rx="7" fill="#091322" stroke="#10F5A0" stroke-opacity="0.6" stroke-width="1"/>
+    <circle cx="27" cy="27" r="4" fill="#10F5A0" class="ph" filter="url(#afGlow)"/>
+    <text x="50" y="25" fill="#F1F5F9" font-size="13" font-weight="700" class="sans">Archon AI Orchestrator</text>
+    <text x="50" y="40" fill="#67E8F9" font-size="9" font-weight="600" letter-spacing="1" class="mono">LANGGRAPH • MULTI-AGENT</text>
+    <!-- Connection port dots -->
+    <circle cx="0" cy="28" r="3" fill="#58A6FF"/>
+    <circle cx="120" cy="54" r="3" fill="#10F5A0"/>
+    <circle cx="240" cy="28" r="3" fill="#FFB454"/>
+  </g>
+
+  <!-- LEFT ORBITAL RING (ref image_3 topology!) -->
+  <g>
+    <circle cx="205" cy="212" r="56" fill="#090D16" stroke="#1E293B" stroke-width="1.2"/>
+    <circle class="spin-l" cx="205" cy="212" r="50" fill="none" stroke="#58A6FF" stroke-opacity="0.55" stroke-width="1.8" stroke-dasharray="24 10 6 10"/>
+    <circle class="spin-l2" cx="205" cy="212" r="42" fill="none" stroke="#67E8F9" stroke-opacity="0.35" stroke-width="1.1" stroke-dasharray="12 10"/>
+    <!-- Cycling packet beads -->
+    <g class="spin-l">
+      <circle cx="205" cy="162" r="3.2" fill="#FFFFFF" filter="url(#afGlow)"/>
+      <circle cx="205" cy="262" r="2.6" fill="#58A6FF" filter="url(#afGlow)"/>
+    </g>
+    <text x="205" y="201" text-anchor="middle" fill="#67E8F9" font-size="8.2" font-weight="700" letter-spacing="1.2" class="mono">REASONING</text>
+    <text x="205" y="218" text-anchor="middle" fill="#F8FAFC" font-size="13.5" font-weight="800" class="mono">LLM</text>
+    <text x="205" y="230" text-anchor="middle" fill="#64748B" font-size="6.8" letter-spacing="0.4" class="mono">GEMINI • QWEN</text>
+  </g>
+
+  <!-- CENTER TOOL/MEMORY MODULE -->
+  <g transform="translate(404, 182)">
+    <rect width="192" height="64" rx="12" fill="#0B111A" stroke="#10F5A0" stroke-opacity="0.48" stroke-width="1.2"/>
+    <text x="96" y="21" text-anchor="middle" fill="#10F5A0" font-size="8.5" font-weight="700" letter-spacing="1.4" class="mono">MEMORY &amp; TOOL BUS</text>
+    <!-- 3 mini glowing circular tool nodes (ref image_2) -->
+    <circle cx="48" cy="42" r="11" fill="#09161D" stroke="#58A6FF" stroke-opacity="0.65" stroke-width="1.1"/>
+    <text x="48" y="45" text-anchor="middle" fill="#CBD5E1" font-size="7.2" font-weight="700" class="mono">CV</text>
+    <circle cx="96" cy="42" r="11" fill="#091817" stroke="#10F5A0" stroke-opacity="0.7" stroke-width="1.1"/>
+    <text x="96" y="45" text-anchor="middle" fill="#CBD5E1" font-size="7.2" font-weight="700" class="mono">UI</text>
+    <circle cx="144" cy="42" r="11" fill="#110F22" stroke="#8B7CFF" stroke-opacity="0.7" stroke-width="1.1"/>
+    <text x="144" y="45" text-anchor="middle" fill="#CBD5E1" font-size="7.2" font-weight="700" class="mono">3D</text>
+  </g>
+
+  <!-- RIGHT ORBITAL RING (ref image_3 + thermal amber spark!) -->
+  <g>
+    <circle cx="795" cy="212" r="56" fill="#0D0C12" stroke="#2D2722" stroke-width="1.2"/>
+    <circle class="spin-r" cx="795" cy="212" r="50" fill="none" stroke="#FFB454" stroke-opacity="0.58" stroke-width="1.8" stroke-dasharray="22 10 8 10"/>
+    <circle class="spin-r2" cx="795" cy="212" r="42" fill="none" stroke="#8B7CFF" stroke-opacity="0.42" stroke-width="1.1" stroke-dasharray="14 10"/>
+    <g class="spin-r">
+      <circle cx="795" cy="162" r="3.2" fill="#FFF3D6" filter="url(#amberGlow)"/>
+      <circle cx="795" cy="262" r="2.6" fill="#8B7CFF" filter="url(#afGlow)"/>
+    </g>
+    <text x="795" y="201" text-anchor="middle" fill="#FFB454" font-size="8.2" font-weight="700" letter-spacing="1.2" class="mono">EXECUTION</text>
+    <text x="795" y="218" text-anchor="middle" fill="#F8FAFC" font-size="13.5" font-weight="800" class="mono">APPS</text>
+    <text x="795" y="230" text-anchor="middle" fill="#64748B" font-size="6.8" letter-spacing="0.4" class="mono">PY • QT • API</text>
+  </g>
+
+  <!-- Bottom Output Pills -->
+  <g transform="translate(274, 286)">
+    <rect x="0" y="0" width="106" height="24" rx="6" fill="#0B0F17" stroke="#243044"/>
+    <text x="53" y="15.5" text-anchor="middle" fill="#67E8F9" font-size="8.5" font-weight="700" letter-spacing="0.9" class="mono">SAM 2 • YOLO</text>
+    <rect x="116" y="0" width="118" height="24" rx="6" fill="#0B0F17" stroke="#243044"/>
+    <text x="175" y="15.5" text-anchor="middle" fill="#10F5A0" font-size="8.5" font-weight="700" letter-spacing="0.9" class="mono">SYNTHETIC DATA</text>
+    <rect x="244" y="0" width="104" height="24" rx="6" fill="#0B0F17" stroke="#243044"/>
+    <text x="296" y="15.5" text-anchor="middle" fill="#A5B4FC" font-size="8.5" font-weight="700" letter-spacing="0.9" class="mono">AGENTIC UI</text>
+    <rect x="358" y="0" width="94" height="24" rx="6" fill="#0B0F17" stroke="#243044"/>
+    <text x="405" y="15.5" text-anchor="middle" fill="#FFB454" font-size="8.5" font-weight="700" letter-spacing="0.9" class="mono">DESKTOP AI</text>
+  </g>
+
+  <!-- Subtle corner ticks -->
+  <g stroke="#475569" stroke-width="1.2" fill="none">
+    <path d="M 12 28 L 12 12 L 28 12"/>
+    <path d="M 988 28 L 988 12 L 972 12"/>
+    <path d="M 12 302 L 12 318 L 28 318"/>
+    <path d="M 988 302 L 988 318 L 972 318"/>
+  </g>
+</svg>
