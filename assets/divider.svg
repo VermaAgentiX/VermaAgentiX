@@ -1,0 +1,33 @@
+<svg width="1000" height="24" viewBox="0 0 1000 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="divGrad" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F58A" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#00F58A" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#00D4FF" stop-opacity="0.9"/>
+      <stop offset="78%" stop-color="#00F58A" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#00F58A" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="dGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      @keyframes pulseD { 0%, 100% { opacity: 0.65; } 50% { opacity: 1; } }
+      .pd { animation: pulseD 2.4s ease-in-out infinite; }
+    </style>
+  </defs>
+  <line x1="20" y1="12" x2="980" y2="12" stroke="url(#divGrad)" stroke-width="1.4"/>
+  <circle r="3" fill="#00F58A" filter="url(#dGlow)">
+    <animateMotion dur="3.8s" repeatCount="indefinite" path="M 60 12 L 940 12"/>
+  </circle>
+  <circle r="2.5" fill="#00D4FF" filter="url(#dGlow)">
+    <animateMotion dur="3.8s" repeatCount="indefinite" path="M 940 12 L 60 12"/>
+  </circle>
+  <g class="pd" filter="url(#dGlow)">
+    <polygon points="500,5 507,12 500,19 493,12" fill="#071B24" stroke="#00F58A" stroke-width="1.4"/>
+    <circle cx="500" cy="12" r="2" fill="#00D4FF"/>
+  </g>
+</svg>

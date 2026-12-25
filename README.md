@@ -1,30 +1,33 @@
 <!-- Profile README for github.com/VermaAgentiX -->
 
-<!-- ═══════════════ HEADER BANNER ═══════════════ -->
+<!-- ═══════════════ FUTURISTIC NEURAL HUD HERO ═══════════════ -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:00f58a&height=220&section=header&text=Abhishek%20Verma&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Full%20Stack%20Developer%20%E2%80%A2%20aka.%20Archon%20Vertex&descSize=18&descAlignY=58" alt="header" />
+  <img width="100%" src="./assets/hero-banner.svg" alt="Abhishek Verma — VermaAgentiX Neural HUD" />
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00F58A&center=true&vCenter=true&width=820&height=50&lines=Hi+%F0%9F%91%8B%2C+I'm+Abhishek+Verma;AI+%26+Full+Stack+Developer;Building+Agentic+AI+systems+with+LangGraph+%26+LangChain;Python+%7C+Django+%7C+React+%7C+Qt%2FPySide;Crafting+AI+tools%2C+3D+synthetic+data+%26+enterprise+apps" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2600&pause=900&color=00F58A&center=true&vCenter=true&width=820&height=44&lines=Hi+%F0%9F%91%8B%2C+I'm+Abhishek+Verma+%E2%80%94+aka.+Archon+Vertex;Building+Agentic+AI+with+LangGraph+%26+LangChain;Crafting+3D+Synthetic+Data+%26+Computer+Vision+Pipelines;Engineering+Native+AI+Desktop+Apps+with+PySide6+%2F+Qt;Python+%7C+Django+%7C+React+%7C+FastAPI+%7C+TensorFlow" alt="Animated Typing Tagline" />
   </a>
 </p>
 
 <p align="center">
-
-  <img src="https://img.shields.io/github/followers/VermaAgentiX?label=Followers&style=for-the-badge&logo=github&color=0f2027&labelColor=00f58a&logoColor=black" alt="followers" />
-  <img src="https://img.shields.io/badge/Open%20to-Work-00f58a?style=for-the-badge&logo=briefcase&logoColor=black" alt="open to work" />
+  <img src="https://img.shields.io/github/followers/VermaAgentiX?label=FOLLOWERS&style=for-the-badge&logo=github&logoColor=070B12&labelColor=00F58A&color=0D131F" alt="GitHub Followers" />
+  <img src="https://komarev.com/ghpvc/?username=VermaAgentiX&label=PROFILE+VIEWS&color=0D131F&labelColor=00D4FF&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-0D131F?style=for-the-badge&logo=rocket&logoColor=070B12&labelColor=00F58A" alt="Open to Work" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/vermaagentix/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:abhi639679@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://soloist.ai/abhishek-verma"><img src="https://img.shields.io/badge/Portfolio-00f58a?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio" /></a>
-  <a href="https://www.instagram.com/abhiiverma007/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.linkedin.com/in/vermaagentix/"><img src="https://img.shields.io/badge/LinkedIn-0D131F?style=for-the-badge&logo=linkedin&logoColor=00D4FF" alt="LinkedIn" /></a>
+  <a href="mailto:abhi639679@gmail.com"><img src="https://img.shields.io/badge/Email-0D131F?style=for-the-badge&logo=gmail&logoColor=00F58A" alt="Email" /></a>
+  <a href="https://soloist.ai/abhishek-verma"><img src="https://img.shields.io/badge/Portfolio-0D131F?style=for-the-badge&logo=googlechrome&logoColor=00F58A" alt="Portfolio" /></a>
+  <a href="./CV/Resume%20Abhishek%20Verma.pdf"><img src="https://img.shields.io/badge/Resume%20%2F%20CV-0D131F?style=for-the-badge&logo=readthedocs&logoColor=00D4FF" alt="Resume / CV" /></a>
+  <a href="https://www.instagram.com/abhiiverma007/"><img src="https://img.shields.io/badge/Instagram-0D131F?style=for-the-badge&logo=instagram&logoColor=A78BFA" alt="Instagram" /></a>
 </p>
 
----
+<p align="center">
+  <img width="100%" src="./assets/divider.svg" alt="" />
+</p>
 
 ## 👨‍💻 About Me
 
@@ -45,76 +48,117 @@ me = AbhishekVerma()
 me.say_hi()
 ```
 
-- 🔭 I design **secure, fully responsive native enterprise apps** powered by **agentic-AI solutions**
-- 🌱 Currently exploring **Generative AI, Deep Learning & agent orchestration**
-- 🖥️ Building **custom enterprise desktop tools** with Qt / Python / LangGraph / LangChain
-- 🌐 Interested in **Product Design & Business Intelligence**
-- 💬 Ask me about **Python, Django, React, AI agents, Blender synthetic data**
-
----
+<p align="center">
+  <img width="100%" src="./assets/neural-orbit.svg" alt="Core Focus & Neural System Architecture" />
+</p>
 
 <p align="center">
-  <a href="https://github.com/VermaAgentiX?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20all%20repositories-111827?style=for-the-badge&logo=github&logoColor=00F5A0" alt="Explore all repositories" />
+  <img width="100%" src="./assets/divider.svg" alt="" />
+</p>
+
+## 🚀 Featured Systems
+
+<p align="center">
+  <a href="https://github.com/VermaAgentiX/Label-Blend-AI-driven-Image-Annotation-Studio">
+    <img width="49%" src="./assets/card-labelblend.svg" alt="LabelBlend Studio" />
+  </a>
+  <a href="https://github.com/VermaAgentiX/Octopus-v1.7-Agentic-AI-Internet-Browser">
+    <img width="49%" src="./assets/card-octopus.svg" alt="Octopus v1.7 — Agentic AI Browser" />
   </a>
 </p>
 
-| Project                                                                                                              | What it does                                                                                                                                                | Stack                                              |
-| :------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------- |
-| 🧠 **[LabelBlend Studio](https://github.com/VermaAgentiX/Label-Blend-Studio-Image-Segmentation-Tool)**               | AI-assisted synthetic dataset generation, image augmentation, automatic YOLO annotations, bounding-box & segmentation workflows                             | `Python` `PySide6` `SAM 2` `OpenCV` `Pillow`       |
-| 🤖 **[Octopus v1.7 — Agentic AI Browser](https://github.com/VermaAgentiX/Octopus-v1.7-Agentic-AI-Internet-Browser)** | Agentic AI browser that performs multi-source information gathering, reasoning, and tool-based workflows through a modern native interface                  | `Python` `LangChain` `Qt` `Qwen` `Gemini API`      |
-| 🧩 **[Keras Designer](https://github.com/VermaAgentiX/Keras-Designer-A-Neural-Network-Designer-Editor)**             | Visual neural-network designer and code editor for building architectures, validating layers, visualizing connections, and generating Keras/TensorFlow code | `Python` `PySide6` `Keras` `TensorFlow` `Qt`       |
-| ✨ **[VisionX Denoiser](https://github.com/VermaAgentiX/VisionX-Desoiser-Face-Restoration-and-Image-Enhancer-Tool)**  | Local AI image and video restoration application for facial enhancement, denoising, and upscaling with GPU acceleration                                     | `Python` `PySide6` `GFPGAN` `Real-ESRGAN` `OpenCV` |
-
-
-
-## 🛠️ Tech Stack
+<p align="center">
+  <a href="https://github.com/VermaAgentiX/Keras-Designer-A-Neural-Network-Designer-Editor">
+    <img width="49%" src="./assets/card-keras.svg" alt="Keras Designer" />
+  </a>
+  <a href="https://github.com/VermaAgentiX/VisionX-Desoiser-Face-Restoration-and-Image-Enhancer-Tool">
+    <img width="49%" src="./assets/card-visionx.svg" alt="VisionX Denoiser" />
+  </a>
+</p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,flask,react,js,ts,html,css,tailwind,nodejs&perline=10" alt="core" /><br/>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,docker,git,github,linux,vscode,figma,blender&perline=10" alt="tools" /><br/>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,qt,fastapi,postman&perline=10" alt="ai" />
+  <a href="https://github.com/VermaAgentiX/Agentic-UI-Object-Interaction-Framework">
+    <img width="49%" src="./assets/card-agentic-ui.svg" alt="Agentic UI Object Interaction Framework" />
+  </a>
+  <a href="https://github.com/VermaAgentiX/Stock-Trading-Automation-App-Using-Transformer-Model">
+    <img width="49%" src="./assets/card-trading.svg" alt="Transformer Trading Automation" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://labelblend-studio.vercel.app/">
+    <img src="https://img.shields.io/badge/LIVE%20PRODUCT-LabelBlend%20Studio-00F58A?style=for-the-badge&logo=vercel&logoColor=070B12" alt="LabelBlend Studio Live" />
+  </a>
+  <a href="https://github.com/VermaAgentiX?tab=repositories">
+    <img src="https://img.shields.io/badge/EXPLORE%20ALL-19%2B%20REPOSITORIES-0D131F?style=for-the-badge&logo=github&logoColor=00F58A" alt="Explore all repositories" />
+  </a>
 </p>
 
 <details>
-<summary><b>🧩 AI / ML & Agentic Frameworks (click to expand)</b></summary>
+<summary><b>📂 More Notable Builds &amp; Research (click to expand)</b></summary>
+<br/>
+
+| Project | Highlights | Stack |
+| :--- | :--- | :--- |
+| 🎯 **[3D Synthetic Data Research](https://github.com/VermaAgentiX/Synthetic-Data-Generation-for-Computer-Vision-AI-Research)** | Large-scale masked image segmentation dataset generation in Blender 3D for deep-learning CV & YOLO training (`2★`) | `Blender` `Python` `YOLO` `Jupyter` |
+| 📋 **[Linkific Tasks](https://github.com/VermaAgentiX/Linkific-Tasks)** | Task & project management platform for organizing work, tracking progress, and boosting team productivity | `Python` `Full Stack` |
+| 🧪 **[LabmentiX Projects](https://github.com/VermaAgentiX/LabmentiX-Projects)** | Applied AI and exploratory data analysis notebooks across real-world datasets | `Python` `EDA` `Jupyter` |
+| 🏪 **[Finance Flow v1.1](https://github.com/VermaAgentiX/Finance-Flow-v1.1-Inventory-Management-Tool)** | Retail inventory & automated tax-invoice billing desktop software | `Python` `Desktop UI` `SQL` |
+| ⚡ **[Python Code Tester](https://github.com/VermaAgentiX/Python-Code-Tester)** | Execute and validate Python snippets directly from websites or clipboard | `Python` `Automation` |
+
+</details>
+
+<p align="center">
+  <img width="100%" src="./assets/divider.svg" alt="" />
+</p>
+
+## 🛠️ Tech Arsenal
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,django,flask,fastapi,react,js,ts,html,css,tailwind&theme=dark&perline=10" alt="Languages and Web Frameworks" /><br/>
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,qt,nodejs,mysql,postgres,mongodb,docker,git&theme=dark&perline=10" alt="AI, Desktop and Data" /><br/>
+  <img src="https://skillicons.dev/icons?i=github,linux,vscode,figma,blender,postman&theme=dark&perline=10" alt="Tools and 3D" />
+</p>
+
+<details>
+<summary><b>🧠 AI / ML &amp; Agentic Stack (click to expand)</b></summary>
 <br/>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangGraph-00f58a?style=for-the-badge&logoColor=black" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/PySide%20%2F%20Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-00F58A?style=for-the-badge&logoColor=070B12" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/LangChain-0D131F?style=for-the-badge&logo=langchain&logoColor=00F58A" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Gemini%20API-0D131F?style=for-the-badge&logo=googlegemini&logoColor=00D4FF" alt="Gemini API" />
+  <img src="https://img.shields.io/badge/OpenAI-0D131F?style=for-the-badge&logo=openai&logoColor=00F58A" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-0D131F?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/Qwen-0D131F?style=for-the-badge&logoColor=A78BFA" alt="Qwen" />
+  <img src="https://img.shields.io/badge/SAM%202-0D131F?style=for-the-badge&logo=meta&logoColor=00D4FF" alt="SAM 2" />
+  <img src="https://img.shields.io/badge/YOLO-0D131F?style=for-the-badge&logoColor=00F58A" alt="YOLO" />
+  <img src="https://img.shields.io/badge/Real--ESRGAN-0D131F?style=for-the-badge&logoColor=00D4FF" alt="Real-ESRGAN" />
+  <img src="https://img.shields.io/badge/GFPGAN-0D131F?style=for-the-badge&logoColor=A78BFA" alt="GFPGAN" />
+  <img src="https://img.shields.io/badge/PySide6%20%2F%20Qt-0D131F?style=for-the-badge&logo=qt&logoColor=00F58A" alt="PySide6 / Qt" />
+  <img src="https://img.shields.io/badge/Pandas-0D131F?style=for-the-badge&logo=pandas&logoColor=00D4FF" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-0D131F?style=for-the-badge&logo=numpy&logoColor=00F58A" alt="NumPy" />
 </p>
 </details>
 
----
+<p align="center">
+  <img width="100%" src="./assets/divider.svg" alt="" />
+</p>
 
-📊 GitHub Analytics
+## 📊 Live Telemetry &amp; Analytics
 
 <p align="center">
-  <img height="190" src="https://github-stats-extended.vercel.app/api?username=VermaAgentiX&show_icons=true&include_all_commits=true&hide_border=true&theme=tokyonight&cache_seconds=1800" alt="GitHub statistics" />
-  <img height="190" src="https://github-stats-extended.vercel.app/api/top-langs/?username=VermaAgentiX&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&cache_seconds=1800" alt="Top languages" />
+  <img height="185" src="https://github-stats-extended.vercel.app/api?username=VermaAgentiX&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D131F&title_color=00F58A&icon_color=00D4FF&text_color=C9D1D9&ring_color=00F58A&border_radius=12&cache_seconds=1800" alt="GitHub Statistics" />
+  <img height="185" src="https://github-stats-extended.vercel.app/api/top-langs/?username=VermaAgentiX&layout=compact&langs_count=8&hide_border=true&bg_color=0D131F&title_color=00F58A&text_color=C9D1D9&border_radius=12&cache_seconds=1800" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img height="190" src="https://streak-stats.demolab.com/?user=VermaAgentiX&theme=tokyonight&hide_border=true&border_radius=10&short_numbers=true" alt="GitHub contribution streak" />
-</p>
-
-
-
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=VermaAgentiX&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="streak" />
+  <img height="185" src="https://streak-stats.demolab.com/?user=VermaAgentiX&hide_border=true&background=0D131F&stroke=1B2838&ring=00F58A&fire=00D4FF&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=00F58A&sideLabels=8B949E&dates=8B949E&border_radius=12&date_format=j%20M%5B%20Y%5D" alt="GitHub Contribution Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=VermaAgentiX&theme=onedark&no-frame=true&no-bg=true&margin-w=10&row=1&column=7" alt="trophies" />
+  <img width="88%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=VermaAgentiX&theme=transparent" alt="Contribution Activity Summary" />
 </p>
-
 
 ### 🐍 Contribution Snake
 
@@ -122,139 +166,96 @@ me.say_hi()
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VermaAgentiX/VermaAgentiX/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VermaAgentiX/VermaAgentiX/output/github-snake.svg" />
-    <img alt="snake animation" src="https://raw.githubusercontent.com/VermaAgentiX/VermaAgentiX/output/github-snake-dark.svg" />
+    <img width="100%" alt="Animated GitHub Contribution Snake" src="https://raw.githubusercontent.com/VermaAgentiX/VermaAgentiX/output/github-snake-dark.svg" />
   </picture>
 </p>
 
----
+<p align="center">
+  <img width="100%" src="./assets/divider.svg" alt="" />
+</p>
 
-## 🚀 Featured Projects
+## 🧪 Currently Exploring &amp; Education
 
-01 · LabelBlend Studio
+<table>
+  <tr>
+    <th align="left">Domain</th>
+    <th align="left">Active Focus</th>
+  </tr>
+  <tr>
+    <td>🧠 <b>Agentic AI</b></td>
+    <td>Multi-agent orchestration, LangGraph state machines, tool calling, memory &amp; local LLM workflows</td>
+  </tr>
+  <tr>
+    <td>🎨 <b>Computer Vision</b></td>
+    <td>SAM 2 segmentation, Blender 3D synthetic data generation, image restoration &amp; YOLO pipelines</td>
+  </tr>
+  <tr>
+    <td>🖥️ <b>AI Desktop Systems</b></td>
+    <td>Native Qt / PySide6 tooling, async worker pipelines, GPU-aware interfaces &amp; enterprise reliability</td>
+  </tr>
+  <tr>
+    <td>🌐 <b>Product Engineering</b></td>
+    <td>Django / React / FastAPI apps, clean APIs, business intelligence &amp; user-focused AI UX</td>
+  </tr>
+  <tr>
+    <td>🎓 <b>Education</b></td>
+    <td><b>B.Tech in Computer Science &amp; Engineering (AI &amp; ML)</b> — Oriental Institute of Science &amp; Technology (OIST), Bhopal · RGPV · 2026</td>
+  </tr>
+</table>
 
-<a href="https://github.com/VermaAgentiX/Label-Blend-Studio-Image-Segmentation-Tool">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=VermaAgentiX&repo=Label-Blend-Studio-Image-Segmentation-Tool&theme=tokyonight&hide_border=true&cache_seconds=1800" alt="LabelBlend Studio repository card" />
-</a>
+<p align="center">
+  <img width="100%" src="./assets/divider.svg" alt="" />
+</p>
 
-AI-assisted desktop tooling for synthetic image generation, augmentation, dataset creation, and computer-vision annotation. The project combines visual workflows with YOLO-format annotation generation and SAM 2-powered segmentation capabilities.
-
-Product: LabelBlend Pro — Microsoft Store · Documentation · Studio site
-
-02 · Octopus v1.7 — Agentic AI Browser
-
-<a href="https://github.com/VermaAgentiX/Octopus-v1.7-Agentic-AI-Internet-Browser">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=VermaAgentiX&repo=Octopus-v1.7-Agentic-AI-Internet-Browser&theme=tokyonight&hide_border=true&cache_seconds=1800" alt="Octopus repository card" />
-</a>
-
-An agentic AI internet browser built around LangChain + Qt, designed to gather information from multiple sources, reason over user requests, and use tools with local/online model integrations.
-
-Core: Python · Qt · LangChain · Qwen · Gemini
-
-03 · Keras Designer
-
-<a href="https://github.com/VermaAgentiX/Keras-Designer-A-Neural-Network-Designer-Editor">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=VermaAgentiX&repo=Keras-Designer-A-Neural-Network-Designer-Editor&theme=tokyonight&hide_border=true&cache_seconds=1800" alt="Keras Designer repository card" />
-</a>
-
-A visual neural-network designer and code editor for creating architectures on a canvas, switching between Sequential and Functional API concepts, validating parameters, visualizing connections, and generating Keras/TensorFlow code.
-
-Core: Python · Qt · Keras · TensorFlow · Visual model design
-
-04 · VisionX Denoiser & Face Restoration
-
-<a href="https://github.com/VermaAgentiX/VisionX-Desoiser-Face-Restoration-and-Image-Enhancer-Tool">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=VermaAgentiX&repo=VisionX-Desoiser-Face-Restoration-and-Image-Enhancer-Tool&theme=tokyonight&hide_border=true&cache_seconds=1800" alt="VisionX repository card" />
-</a>
-
-A local AI image/video restoration tool using GFPGAN and Real-ESRGAN with Qt-based interaction, side-by-side comparisons, zoom/pan workflows, background processing, and GPU-accelerated enhancement.
-
-Core: Python · PySide6 · Real-ESRGAN · GFPGAN · OpenCV · FFmpeg
-
-05 · Transformer Trading Automation
-
-<a href="https://github.com/VermaAgentiX/Stock-Trading-Automation-App-Using-Transformer-Model">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=VermaAgentiX&repo=Stock-Trading-Automation-App-Using-Transformer-Model&theme=tokyonight&hide_border=true&cache_seconds=1800" alt="Transformer trading repository card" />
-</a>
-
-A desktop research/automation application combining Transformer-based time-series forecasting, interactive charts, alerts, trade monitoring, and model-driven decision support.
-
-Core: Python · TensorFlow · Keras · PyQt6 · Lightweight Charts
-
-
-
-
----
-
-## 🎓 Certifications
+## 🎓 Certifications Vault
 
 <table align="center">
   <tr>
     <th align="center">Microsoft Python</th>
     <th align="center">Meta Backend</th>
     <th align="center">Meta Frontend</th>
+  </tr>
+  <tr>
+    <td align="center"><img width="260" src="./microsoft_python.jpg" alt="Microsoft Python Certificate" /></td>
+    <td align="center"><img width="260" src="./meta_backend.jpg" alt="Meta Backend Certificate" /></td>
+    <td align="center"><img width="260" src="./meta_frontend.jpg" alt="Meta Frontend Certificate" /></td>
+  </tr>
+  <tr>
+    <th align="center">Meta Django Web Framework</th>
     <th align="center">Generative AI</th>
+    <th align="center">Synthetic Data (Blender 3D)</th>
   </tr>
   <tr>
-    <td><img src="./microsoft_python.jpg" alt="Microsoft Python" /></td>
-    <td><img src="./meta_backend.jpg" alt="Meta Backend" /></td>
-    <td><img src="./meta_frontend.jpg" alt="Meta Frontend" /></td>
-    <td><img src="./gen_ai.jpg" alt="Generative AI" /></td>
+    <td align="center"><img width="260" src="./meta_django.jpg" alt="Meta Django Certificate" /></td>
+    <td align="center"><img width="260" src="./gen_ai.jpg" alt="Generative AI Certificate" /></td>
+    <td align="center"><img width="260" src="./blender_3d.jpg" alt="Blender 3D Synthetic Data Certificate" /></td>
   </tr>
   <tr>
-    <th align="center">Synthetic Data (Blender)</th>
     <th align="center">Google Project Management</th>
     <th align="center">Cisco Python</th>
     <th align="center">Data Analytics</th>
   </tr>
   <tr>
-    <td><img src="./blender_3d.jpg" alt="Blender 3D" /></td>
-    <td><img src="./project_management.jpg" alt="Project Management" /></td>
-    <td><img src="./cisco_python.jpg" alt="Cisco Python" /></td>
-    <td><img src="./data_analytics.jpg" alt="Data Analytics" /></td>
+    <td align="center"><img width="260" src="./project_management.jpg" alt="Google Project Management Certificate" /></td>
+    <td align="center"><img width="260" src="./cisco_python.jpg" alt="Cisco Python Certificate" /></td>
+    <td align="center"><img width="260" src="./data_analytics.jpg" alt="Data Analytics Certificate" /></td>
   </tr>
 </table>
 
----
-
-🧪 Currently Exploring
-
-<table>
-  <tr>
-    <th>Area</th>
-    <th>Exploring / Building</th>
-  </tr>
-  <tr>
-    <td>🧠 Agentic AI</td>
-    <td>Multi-agent orchestration, tool calling, memory, local LLM workflows</td>
-  </tr>
-  <tr>
-    <td>🎨 Computer Vision</td>
-    <td>Segmentation, synthetic data generation, restoration, vision pipelines</td>
-  </tr>
-  <tr>
-    <td>🖥️ AI Desktop</td>
-    <td>Qt/PySide6 applications, responsive workers, GPU-aware UX</td>
-  </tr>
-  <tr>
-    <td>🌐 Product Engineering</td>
-    <td>Django/React applications, APIs, data workflows, user-focused tooling</td>
-  </tr>
-</table>
-
----
-🎓 Education
-
-Bachelor of Technology — Computer Science & Engineering (AI & ML)
-Oriental Institute of Science & Technology (OIST), Bhopal · RGPV · 2026
+<p align="center">
+  <img width="100%" src="./assets/divider.svg" alt="" />
+</p>
 
 ## 🤝 Let's Connect
 
 <p align="center">
-  <em>"Here are some of my innovative concepts & projects. Open to collaborations, internships, and AI-driven product ideas!"</em>
+  <em>"Turning bold AI ideas into secure, responsive, real-world products. Open to collaborations, internships, and ambitious builds!"</em>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=00F58A&center=true&vCenter=true&width=600&lines=Thanks+for+stopping+by!+%E2%AD%90;Drop+a+star+if+you+like+my+work;Let's+build+something+amazing+together" alt="footer typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2800&pause=900&color=00F58A&center=true&vCenter=true&width=640&lines=Thanks+for+stopping+by!+%E2%AD%90;Drop+a+star+if+you+enjoyed+a+project;Let's+build+something+useful+together!" alt="Footer Animated Typing" />
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00f58a,50:203a43,100:0f2027&height=120&section=footer" alt="footer" />
+<p align="center">
+  <img width="100%" src="./assets/footer.svg" alt="VermaAgentiX Animated Neural Footer" />
+</p>

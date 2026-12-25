@@ -1,0 +1,64 @@
+<svg width="1000" height="136" viewBox="0 0 1000 136" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="VermaAgentiX Footer">
+  <defs>
+    <linearGradient id="fBg" x1="0" y1="0" x2="1000" y2="136" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05080F"/>
+      <stop offset="50%" stop-color="#081620"/>
+      <stop offset="100%" stop-color="#061A18"/>
+    </linearGradient>
+    <linearGradient id="w1" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F58A" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#00D4FF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="w2" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#00F58A" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0.28"/>
+    </linearGradient>
+    <filter id="fGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="fClip">
+      <rect x="1" y="1" width="998" height="134" rx="16"/>
+    </clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes waveShiftA { 0% { transform: translateX(0); } 100% { transform: translateX(-250px); } }
+      @keyframes waveShiftB { 0% { transform: translateX(-250px); } 100% { transform: translateX(0); } }
+      @keyframes blinkF { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+      .wa { animation: waveShiftA 8s linear infinite; }
+      .wb { animation: waveShiftB 11s linear infinite; }
+      .bf { animation: blinkF 2.2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#fClip)">
+    <rect width="1000" height="136" fill="url(#fBg)"/>
+
+    <!-- Flowing Dual Neural Waves -->
+    <g class="wb">
+      <path d="M -250 92 Q -125 68, 0 92 T 250 92 T 500 92 T 750 92 T 1000 92 T 1250 92 L 1250 140 L -250 140 Z" fill="url(#w2)" opacity="0.35"/>
+      <path d="M -250 92 Q -125 68, 0 92 T 250 92 T 500 92 T 750 92 T 1000 92 T 1250 92" fill="none" stroke="#00D4FF" stroke-opacity="0.5" stroke-width="1.4"/>
+    </g>
+    <g class="wa">
+      <path d="M -250 100 Q -125 76, 0 100 T 250 100 T 500 100 T 750 100 T 1000 100 T 1250 100 L 1250 140 L -250 140 Z" fill="url(#w1)" opacity="0.35"/>
+      <path d="M -250 100 Q -125 76, 0 100 T 250 100 T 500 100 T 750 100 T 1000 100 T 1250 100" fill="none" stroke="#00F58A" stroke-opacity="0.7" stroke-width="1.6"/>
+    </g>
+
+    <!-- Corner Ticks -->
+    <path d="M 18 32 L 18 16 L 34 16" stroke="#00F58A" stroke-opacity="0.7" stroke-width="1.8" fill="none"/>
+    <path d="M 982 32 L 982 16 L 966 16" stroke="#00D4FF" stroke-opacity="0.7" stroke-width="1.8" fill="none"/>
+
+    <!-- Centered HUD Sign-off -->
+    <text x="500" y="40" text-anchor="middle" fill="#F0F6FC" font-size="13.5" font-weight="700" letter-spacing="3" class="mono">BUILD  <tspan fill="#00F58A">•</tspan>  ITERATE  <tspan fill="#00D4FF">•</tspan>  DEPLOY</text>
+    <text x="500" y="62" text-anchor="middle" fill="#8EA3B8" font-size="10" letter-spacing="1.6" class="mono">VERMAAGENTIX  <tspan fill="#00F58A">//</tspan>  BHOPAL, INDIA  <tspan fill="#00D4FF">//</tspan>  OPEN TO COLLAB</text>
+    <circle cx="298" cy="58.5" r="2.6" fill="#00F58A" class="bf" filter="url(#fGlow)"/>
+    <circle cx="702" cy="58.5" r="2.6" fill="#00D4FF" class="bf" filter="url(#fGlow)"/>
+    <text x="500" y="119" text-anchor="middle" fill="#E8FFF5" font-size="9.5" font-weight="600" letter-spacing="2" class="mono" opacity="0.92">THANKS FOR VISITING • STAR A REPO IF IT INSPIRED YOU</text>
+  </g>
+  <rect x="1" y="1" width="998" height="134" rx="16" fill="none" stroke="#1B2838" stroke-width="1.3"/>
+</svg>
