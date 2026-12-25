@@ -1,5 +1,6 @@
 <svg width="1000" height="400" viewBox="0 0 1000 400" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Abhishek Verma — VermaAgentiX Neural Compute Console" xmlns:c2pa="http://c2pa.org/manifest">
   <defs>
+    
     <linearGradient id="hBg" x1="0" y1="0" x2="1000" y2="400" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#050608"/>
       <stop offset="52%" stop-color="#090C12"/>
